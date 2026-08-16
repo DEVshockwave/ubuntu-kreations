@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>UBUNTU KREATIONS|Accounts</title>
+  <link rel="stylesheet" href="acc.css" />
+</head>
+
+<body>
+  <main class="acc_pg">
+    <section class="acc_pg--welc_sec">
+      <div class="welc_sec--welc_msg">
+        <h1>Let's Create An Account!</h1>
+        <p>welcome! let's get started by creating your UBUNTU KREATIONS account</p>
+      </div>
+    </section>
+    
+
+    <form accept-charset="utf-8" class="form_page">
+      <fieldset>
+      <div class="fieldset_wrapper">
+        <legend>create account</legend>
+        <div class="input-group">
+          <img src="assets/person.svg" alt="person icon" />
+          <label class="sr-only" for="nameInput">Name</label>
+          <input type="text" placeholder="first name" id="nameInput" name="FN"/>
+          <span class="f_name_error_ui">invalid response</span>
+        </div>
+        
+        <div class="input-group">
+          <img src="assets/person.svg" alt="person icon" /> 
+          <label class="sr-only" for="nameInput2">last name</label>
+          <input type="text" placeholder="last name" id="nameInput2" name="LN" />
+          <span class="l_name_error_ui">invalid response</span>
+        </div>
+        
+        <div class="input-group">
+          <img src="assets/email.svg" alt="email icon" /> 
+          <label class="sr-only" for="emailInput">email</label>
+          <input type="email" placeholder="your email" id="emailInput" name="email"/>
+          <span class="email_error_ui">please enter a valid email</span>
+        </div>
+        
+        <div class="location_input">
+          
+         <div class="input-group">
+           <img src="assets/location.svg" alt="location icon" />
+           <label class="sr-only" for="SO_Input">State</label>
+           <input type="text" placeholder="state" id="SO_Input" name="state"/>
+           <span class="state_error_ui">invalid</span>
+         </div>
+         
+         <div class="input-group">
+           <img src="assets/location.svg" alt="location icon" />
+           <label class="sr-only" for="cityInput">city</label>
+           <input type="text" placeholder="city" id="cityInput" name="city" />
+           <span class="city_error_ui">invalid</span>
+         </div>
+         
+        </div>
+       <div class="agreeGroup">
+        <input type="checkbox" id="agreeButton" name="confirmAgreement" />
+        <label for="agreeButton">by creating an account you agree to our <a href="terms_and_service.html">terms of service</a> and <a href="privacy-policy.html">privacy policy</a></label>
+      </div>
+        <button class="submitBtn">submit</button>
+      </div>
+      </fieldset>
+    </form>    
+    
+    <section class="loggedInPage">
+      <span>redirect to products page in....</span>
+      <div class="redirectTimer">
+        <span class="currentTimeEl">5</span>
+      </div>
+      <p>you are already logged in</p>
+    </section>
+    
+  </main>
+</body>
+<script src="auth.js"></script>
+</html>

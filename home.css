@@ -1,0 +1,385 @@
+* {
+  /*outline: 1px solid white;*/
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box; /* Crucial for keeping sizing accurate */
+}
+
+@font-face {
+  font-family: 'Digital-7';
+  src: url('digital-7.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.home_page {
+  font-family: 'Times New Roman', Times, serif;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: linear-gradient(135deg, hsla(250, 8%, 9%, .8) 0%, hsla(304, 66%, 0%, 0.4)100%), url("assets/bg.jpg");
+  position: relative;
+  overflow-x: hidden;
+  border: 1px solid white;
+  user-select: none;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.home_page--hero_section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Spreads navigation, text, and image evenly */
+  align-items: center;
+  padding-top: 80px; /* Leaves clear space for the fixed navbar */
+  padding-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 1. Header Navigation Fix */
+.hero_section--navigation_section {
+  width: 100%;
+  height: 60px; /* Fixed height is more reliable for headers than percentages */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  background: rgba(14, 13, 16, 0.8); /* Semi-transparent blur background */
+  backdrop-filter: blur(10px);
+  
+}
+
+.hero_section--name_holder {
+  clip-path: polygon(23% 6%, 78% 6%, 100% 100%, 0% 100%);
+  height: 100%;
+  width: 45%;
+  max-width: 200px;
+  font-weight: bold;
+  background-color: cyan;
+  transform: rotate(180deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero_section--name_holder--name {
+  transform: rotate(180deg); 
+  padding: 3px;
+  font-size: 1.2rem;
+  color: black;
+}
+
+.nav_section {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-right: 15px;
+}
+
+.nav_button {
+  background-color: transparent;
+  width: 45px;
+  height: 45px;
+  border: 1px solid cyan;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nav_button--icon {
+  height: 60%;
+  width: 60%;
+  object-fit: contain;
+}
+
+/* 2. Full-screen Mobile Menu Fix */
+.nav_lists {
+  height: 100vh;
+  width: 60vw; /* Takes up clean portion of screen */
+  position: fixed; /* Fixes relative to screen, not header box */
+  top: 0;
+  right: 0;
+  z-index: 200;
+  display: none;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 40px;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.95);
+}
+
+.nav_lists.Open {
+  display: flex;
+  animation: 
+  .6s fade-in2 ease-in,
+   4s pulse ease-in-out infinite,
+   .4s slide-in ease-in
+  ;
+}
+
+@keyframes slide-in{
+  from{transform: translateX(100%)}
+  to{transform: translateX(0);}
+}
+
+.close--nav_lists {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  height: 45px;
+  width: 45px;
+  border: 1px solid cyan;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  font-family: 'Digital-7', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+}
+
+li {
+  list-style: none;
+}
+
+@media (min-width: 600px) {
+  .nav_button{
+    display: none;
+  }
+  .nav_lists{
+    display: flex !important;
+    flex-direction: row;
+    gap: 10px;
+    height: 60px;
+    position: static;
+    background: transparent;
+    border: none;
+    animation: none;
+  }
+  .close--nav_lists{
+    display: none;
+  }
+  .about_cards article{
+    width: 100%;
+    max-width: 100%;
+  }
+  .about_cards{
+    display: grid;
+    grid-gap: 30px;
+    max-width: 900px;
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0px 0 8px #C619D2; }
+  50% { box-shadow: 0px 0 8px cyan; }
+  100% { box-shadow: 0px 0 8px #C619D2; }
+}
+
+/* 3. Text Content Formatting Fix */
+.desc_holder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  margin-top: 40px;
+  text-align: center;
+  z-index: 10;
+}
+
+.desc {
+  width: 100%;
+  font-size: clamp(1.5rem, 6vw, 2.5rem); /* Scales beautifully based on device width */
+  color: white;
+  font-weight: bold;
+  margin-bottom: 20px;
+  animation: 2s fade-in2 ease-in;
+  font-family: 'Courier New', Courier, monospace, sans-serif;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* Replaced stroke with glowing neon shadow */
+}
+
+.secondary_nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.secondary_nav button {
+  padding: 12px 24px;
+  background-color: hsla(325, 70%, 6%, 1);
+  border: 1px solid cyan;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.secondary_nav button a {
+  font-size: 1rem;
+}
+
+/* 4. Sliding Image Fix */
+.hero_section--bag_image {
+  max-height: 40vh; /* Keeps it from expanding over text on short phone screens */
+  width: auto;
+  object-fit: contain;
+  margin-top: auto; /* Naturally pushes it right down to the bottom border */
+  z-index: 2;
+  animation: 1.5s slideFromBottomEdge ease-out forwards;
+}
+
+@keyframes slideFromBottomEdge {
+  0% {
+    transform: translateY(100%); /* Pushes it exactly below the frame line */
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(-17%); /* Lands cleanly at the bottom edge */
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in2 {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.about_page {
+  min-height: 100vh;
+  width: 100vw;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 120px;
+}
+h3{
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.about_cards{
+  display: grid;
+  height: auto;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-items: center;
+  grid-row-gap: 50px;
+}
+
+.about_cards article{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 15px;
+  width: 90%;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.18) 0%, rgba(0, 0, 0, 0.12) 100%);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(225, 225, 225, 0.08);
+}
+
+.about_cards img{
+  width: 80px;
+}
+.about_cards p{
+  text-align: center;
+  font-size: 1.3rem;
+}
+b{
+  color: #13BFDE;
+}
+.reveal {
+  opacity: 0;
+  transition: all 0.8s ease-out;
+}
+
+/* The class JS will add */
+.active {
+  opacity: 1;
+  animation: 
+    .5s slide-in ease-in,
+    10s pulse ease-in-out infinite;
+  
+}
+
+footer{
+  z-index: 20;
+  position: fixed;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: black;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  animation: 10s pulse ease-in-out infinite;
+}
+footer span{
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: cyan;
+}
+.hot_links{
+  display: flex;
+  width: 100vw;
+  height: 30px;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hot_links a{
+  font-size: .8rem;
+  color: cyan;
+}
+.socials{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.socials button{
+  border: none;
+  background: transparent;
+}
+
+.twitter_image{
+  background: cyan !important;
+  border-radius: 50%;
+  padding: 1.2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.twitter_image img{
+  width: 26px;
+  height: 26px;
+}

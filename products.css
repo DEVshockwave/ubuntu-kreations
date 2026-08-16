@@ -1,0 +1,197 @@
+*{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+body{
+  min-height: 100vh;
+  width: 100vw;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-image: linear-gradient(135deg, #1C1037 35%, #1C1037F2 100%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  font-family: 'Times New Roman', Times, serif;
+}
+.nav_bar{
+  position: fixed;
+  bottom: 0;
+  height: 85px;
+  width: 100vw;
+  background-color: #8E0EAE7D;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #EA10F8F0;
+  z-index: 20;
+}
+.nav_lists{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100vw;
+}
+.nav_lists li{
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.nav_lists button{
+  position: relative;
+  display: flex;
+  background: transparent;
+  padding: 15px;
+  border-radius: 50%;
+  border: none;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #6e2e6e, #833783);
+  box-shadow: 5px 5px 10px #311431,
+              -5px -5px 10px #c352c3;
+  
+}
+
+.badge_count{
+  position: absolute;
+  background-color: cyan;
+  bottom: 80%;
+  right: -10%;
+  width: 20px;
+  height: 20px;
+  padding: 5px;
+  border-radius: 50%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+.badge_count.Open{
+  display: flex;
+}
+header{
+  height: 70px;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand_name_holder{
+  clip-path: polygon(23% 6%, 78% 6%, 100% 100%, 0% 100%);
+  height: 100%;
+  width: 45%;
+  max-width: 200px;
+  font-weight: bold;
+  background-color: cyan;
+  transform: rotate(180deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.brand_name{
+  transform: rotate(180deg); 
+  padding: 3px;
+  font-size: 1.2rem;
+  color: black;
+}
+
+.page_desc{
+  color: white;
+  margin-right: 5%;
+  font-size: 2rem;
+}
+.page_desc:active,
+.page_desc:hover{
+  color: red;
+}
+
+.pp_button.Active{
+  border: 1px solid cyan;
+  border-radius: 20px;
+}
+
+.products_section{
+  margin-top: 70px;
+  width: 100vw;
+  height: calc(100vh - 70px - 85px);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  overflow-x: hidden;
+  overflow-y: auto;
+  gap: 10px;
+  padding: 10px;
+  padding-bottom: 20px;
+}
+
+.product_card{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  width: auto;
+  height: 55vh;
+  border: 1px solid #1CBDD09C;
+  color: white;
+  position: relative;
+  background-image: linear-gradient(135deg, #6924D530 35%, #6924D569 100%);
+  backdrop-filter: blur(5px);
+}
+
+.product_card img{
+  margin-top: 2%;
+  width: 95%;
+  height: 50%;
+  border: 1px solid #ABD8DE9C;
+  align-self: center;
+  border-radius: 10px;
+}
+
+.product_card span{
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 5px;
+  white-space: nowrap;
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+}
+.product_card div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  margin-top: 20%;
+}
+
+.product_card div button{
+  width: 48%;
+  height: 50px;
+  color: white;
+  background-image: linear-gradient(85deg,  #6924D5D1 55%, #6924D5 100%);
+  border-radius: 10px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
