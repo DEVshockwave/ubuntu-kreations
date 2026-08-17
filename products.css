@@ -6,7 +6,7 @@
 }
 
 body{
-  min-height: 100vh;
+  min-height: 100dvh;
   width: 100vw;
   position: relative;
   display: flex;
@@ -25,14 +25,13 @@ body{
   bottom: 0;
   height: 85px;
   width: 100vw;
-  background-color: #8E0EAE7D;
+  background-color: #951FB7;
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
   display: flex;
   justify-content: center;
   align-items: center;
   border-top: 1px solid #EA10F8F0;
-  z-index: 20;
 }
 .nav_lists{
   display: flex;
@@ -78,12 +77,11 @@ body{
   display: flex;
 }
 header{
-  height: 70px;
+  height: 60px;
   width: 100vw;
-  position: fixed;
+  position: absolute;
   top: 0;
   left: 0;
-  z-index: 10;
   background-color: black;
   display: flex;
   justify-content: space-between;
@@ -92,7 +90,7 @@ header{
 .brand_name_holder{
   clip-path: polygon(23% 6%, 78% 6%, 100% 100%, 0% 100%);
   height: 100%;
-  width: 45%;
+  width: 50%;
   max-width: 200px;
   font-weight: bold;
   background-color: cyan;
@@ -106,14 +104,14 @@ header{
 .brand_name{
   transform: rotate(180deg); 
   padding: 3px;
-  font-size: 1.2rem;
+  font-size: 1rem;
   color: black;
 }
 
 .page_desc{
   color: white;
   margin-right: 5%;
-  font-size: 2rem;
+  font-size: 1rem;
 }
 .page_desc:active,
 .page_desc:hover{
@@ -126,16 +124,15 @@ header{
 }
 
 .products_section{
-  margin-top: 70px;
+  margin-top: 16%;
+  margin-bottom: 18%;
   width: 100vw;
-  height: calc(100vh - 70px - 85px);
+  height: 80dvh;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   overflow-x: hidden;
   overflow-y: auto;
   gap: 10px;
-  padding: 10px;
-  padding-bottom: 20px;
 }
 
 .product_card{
@@ -146,7 +143,7 @@ header{
   gap: 10px;
   min-width: 0;
   width: auto;
-  height: 55vh;
+  height: 52vh;
   border: 1px solid #1CBDD09C;
   color: white;
   position: relative;
@@ -157,7 +154,7 @@ header{
 .product_card img{
   margin-top: 2%;
   width: 95%;
-  height: 50%;
+  height: 45%;
   border: 1px solid #ABD8DE9C;
   align-self: center;
   border-radius: 10px;
