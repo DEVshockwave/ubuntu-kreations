@@ -8,8 +8,10 @@ if (userData.length>0) {
   isUserLoggedIn = true;
   console.log(isUserLoggedIn)
   setTimeout(()=>{
-    loggedInPage.classList.add('Open')
-    redirectTimer()
+    if(loggedInPage){
+      loggedInPage.classList.add('Open')
+      redirectTimer()
+    }
   }, 2000)
 }
 
@@ -48,6 +50,7 @@ function validateField(inputEl, errorUIEl, isValidCondition) {
   return isValid;
 }
 
+if (emailInput){
 // Real-time Email validation (Traditional Style)
 emailInput.addEventListener('input', function() {
   const emailErrorUI = document.querySelector('.email_error_ui');
@@ -57,7 +60,9 @@ emailInput.addEventListener('input', function() {
     return emailRegex.test(val) && val.length >= 7;
   });
 });
+}
 
+if (form){
 form.addEventListener('submit', function(e) {
   e.preventDefault();
   
@@ -117,7 +122,8 @@ form.addEventListener('submit', function(e) {
       console.log(formDataObject)
       userData.push(formDataObject)
       localStorage.setItem('personalData', JSON.stringify(userData))
-      window.open('products.html')
+      localStorage.setItem('currentUser', JSON.stringify(formDataObject))
+      window.open('products.html',  '_self')
   } else {
     // Focus first invalid text input for user accessibility
     if (!isFNameValid) fNameIn.focus();
@@ -127,6 +133,7 @@ form.addEventListener('submit', function(e) {
     else if (!isCityValid) cityInput.focus();
   }
 });
+}
 
 
 
