@@ -16,6 +16,101 @@
   </header>
   
   <section class="products_section">
+    <!-- javascript will add content here -->
+  </section>
+  
+  <section class="cart_section">
+    
+    <div class="cart_items_holder">
+      
+    </div>
+    
+    <div class="price_details">
+      <span>PRICE DETAILS</span>
+      <div class="price_details_holder">
+        
+        <div class="product_price">
+          <span class="total_prod_price">₦ 00.00</span> 
+          <span>TOTAL ITEMS PRICE</span>
+        </div>
+        
+        <div class="delivery_price">
+          <span>₦ 2500.00 (varies depending on your location)</span> 
+          <span>DELIVERY FEE</span>
+        </div>
+        
+      </div>
+      
+    </div>
+    <div class="total_price">
+        <span class="checkout_price">₦ 00.00</span>
+        <span>TOTAL PRICE</span>
+    </div>
+    
+    <button class="order_button">ORDER NOW</button>
+  </section>
+  
+  <section class="product_view_page">
+    <img src="" alt="product image" class="prod_view_image" />
+    
+    <article class="prod_view_name_sec">
+      <span class="prod_view_name" style="font-size: 1.5rem; color: white; font-weight: bold; width: 50%; height: auto;">PRODUCT NAME</span>
+      <span class="prod_view_price" style="font-size: 1.2rem; color: white;">₦ 00.00</span>
+    </article>
+    
+    <div class="prod_view_desc_sec" style="width:100%; height: auto; border: 1px solid white;">
+      <nav class="desc_nav">
+        <span style="font-size: 1.2rem; color: white;">Description</span>
+        <span style="font-size: 1.2rem; color: white;">></span>
+      </nav>
+      
+      <article class="prod_view_desc" style="padding: 20px;">
+        
+      </article>
+    </div>
+    
+    <article style="font-size: 1.2rem; color: white; display: flex; align-items: center; justify-content: flex-start; padding: 20px; width: 100%;">
+      Payment On Delivery And Returns
+    </article>
+    
+    <div class="btn_holder">
+      
+    </div>
+    
+  </section>
+  
+  <section class="profile_page">
+    
+    <div class="profile_header">
+      <img src="assets/person.svg" alt="person image" style="height: 100px; width: 100px; border-radius: 50%; background-color: black;"/>
+      <span class="greeting_line"> 👋 hello Name </span>
+    </div>
+    
+    <table border="1px solid white">
+      <caption>User's Data</caption>
+      <tr>
+        <th>FIRST NAME</th>
+        <td><div class="user_fn_holder data_holder" data-id="FN"> USER NAME </div></td>
+      </tr>
+      <tr>
+        <th>LAST NAME</th>
+        <td><div class="user_ln_holder data_holder" data-id="LN"> USER NAME </div></td>
+      </tr>
+      <tr>
+        <th>STATE</th>
+        <td><div class="user_st_holder data_holder" data-id="ST"> USER STATE </div></td>
+      </tr>
+      <tr>
+        <th>CITY</th>
+        <td><div class="user_cty_holder data_holder" data-id="CT"> USER CITY </div></td>
+      </tr>
+      <tr>
+        <th>EMAIL</th>
+        <td><div class="user_em_holder data_holder" data-id="FN"> USER EMAIL </div></td>
+      </tr>
+    </table>
+    
+    <button class="delete_acc_btn">DELETE ACCOUNT</button>
     
   </section>
   
@@ -30,4 +125,5 @@
   </nav>
 </body>
 <script src="logic.js"></script>
+<script src="auth.js"></script>
 </html>
